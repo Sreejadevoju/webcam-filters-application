@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Photo Booth</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="camera-container">
+            <video autoplay></video>
+            <canvas></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="capture">📸 Capture</button>
+            <select id="filter">
+                <option value="none">No Filter</option>
+                <option value="grayscale(1)">Grayscale</option>
+                <option value="sepia(1)">Sepia</option>
+                <option value="invert(1)">Invert</option>
+                <option value="contrast(2)">High Contrast</option>
+            </select>
+        </div>
+
+        <div class="gallery"></div>
+
+        <script src="index.js"></script>
+    </body>
+
+</html>
