@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Photo Booth</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1 class="title">📸 Fun Photo Booth</h1>
+
+        <div class="booth">
+            <div class="camera-container">
+                <video autoplay></video>
+                <canvas></canvas>
+            </div>
+
+            <div class="controls">
+                <button id="capture" class="btn primary">Capture</button>
+                <button id="timer" class="btn">⏱ Timer</button>
+                <button id="fullscreen" class="btn">⛶ Fullscreen</button>
+                <select id="filter">
+                    <option value="none">No Filter</option>
+                    <option value="grayscale(1)">Grayscale</option>
+                    <option value="sepia(1)">Sepia</option>
+                    <option value="invert(1)">Invert</option>
+                    <option value="contrast(2)">High Contrast</option>
+                </select>
+                <input type="text" id="caption" placeholder="Add caption...">
+                <select id="sticker">
+                    <option value="">No Sticker</option>
+                    <option value="⭐">Star</option>
+                    <option value="❤️">Heart</option>
+                    <option value="😂">Smile</option>
+                    <option value="🌸">Flower</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="extra-controls">
+            <button id="slideshow" class="btn">▶ Slideshow</button>
+            <button id="collage" class="btn">🖼 Collage</button>
+            <button id="downloadAll" class="btn">⬇ Download All</button>
+            <!-- <button id="themeToggle" class="btn">🌙 Toggle Theme</button> -->
+        </div>
+
+        <h2 class="subtitle">🎨 Your Gallery</h2>
+        <div class="gallery"></div>
+
+        <script src="index.js"></script>
+    </body>
+
+</html>
